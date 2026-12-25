@@ -3,8 +3,8 @@ import reactLogo from "./assets/react.svg";
 import viteLogo from "./assets/vite.svg";
 import heroImg from "./assets/hero.png";
 import "./App.css";
-import Searchbar from "./components/Searchbar";
-import Weathercard from "./components/Weathercard";
+import Searchbar from "./Components/Searchbar";
+import Weathercard from "./Components/Weathercard";
 function App() {
   const [city, setCity] = useState("");
   const [weather, setWeather] = useState(null);
